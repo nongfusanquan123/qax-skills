@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="550px" height="292px" viewBox="0 0 550 292" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>编组 15</title>
+    <defs>
+        <linearGradient x1="0%" y1="0%" x2="0%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#00C1FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00C6FF" offset="52.0877302%"></stop>
+            <stop stop-color="#00CAFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <filter x="-1.7%" y="-9500.0%" width="103.4%" height="19100.0%" filterUnits="objectBoundingBox" id="filter-2">
+            <feGaussianBlur stdDeviation="3.00000024" in="SourceGraphic"></feGaussianBlur>
+        </filter>
+        <linearGradient x1="0%" y1="0%" x2="0%" y2="0%" id="linearGradient-3">
+            <stop stop-color="#00C1FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00C6FF" offset="52.0877302%"></stop>
+            <stop stop-color="#00CAFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="0%" y2="0%" id="linearGradient-4">
+            <stop stop-color="#00C1FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00C6FF" offset="52.0877302%"></stop>
+            <stop stop-color="#00CAFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="0%" y2="0%" id="linearGradient-5">
+            <stop stop-color="#00C1FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00C6FF" offset="52.0877302%"></stop>
+            <stop stop-color="#00CAFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <radialGradient cx="50.0002%" cy="100%" fx="50.0002%" fy="100%" r="85.9735838%" gradientTransform="translate(0.500002,1.000000),scale(0.510775,1.000000),rotate(88.220033),scale(1.000000,0.824899),translate(-0.500002,-1.000000)" id="radialGradient-6">
+            <stop stop-color="#00A6FF" stop-opacity="0.152941182" offset="0%"></stop>
+            <stop stop-color="#00B3FF" stop-opacity="0" offset="100%"></stop>
+        </radialGradient>
+        <polygon id="path-7" points="282.499719 10.2679775 529.500144 10.5187043 529.999944 31.6784354 529.999944 278.42496 4.99994391 278.42496 4.99994391 10.2679775"></polygon>
+        <filter x="-2.9%" y="-5.6%" width="105.7%" height="111.2%" filterUnits="objectBoundingBox" id="filter-8">
+            <feGaussianBlur stdDeviation="15" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="0" dy="0" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0.666666687   0 0 0 0 1  0 0 0 0.211764708 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+        <radialGradient cx="48.635%" cy="100%" fx="48.635%" fy="100%" r="87.9193265%" gradientTransform="translate(0.486350,1.000000),scale(0.484565,1.000000),rotate(88.164181),scale(1.000000,1.197761),translate(-0.486350,-1.000000)" id="radialGradient-9">
+            <stop stop-color="#008CFF" stop-opacity="0.200000003" offset="0%"></stop>
+            <stop stop-color="#0080FF" stop-opacity="0" offset="100%"></stop>
+        </radialGradient>
+        <linearGradient x1="0%" y1="-0.0139%" x2="100%" y2="-0.0139%" id="linearGradient-10">
+            <stop stop-color="#00BCFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00BFFF" offset="51.3381541%"></stop>
+            <stop stop-color="#00C2FF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="0%" y2="0%" id="linearGradient-11">
+            <stop stop-color="#00B3FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#27BFFF" offset="49.4873673%"></stop>
+            <stop stop-color="#00B4FF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="129款边框小标题花纹样式" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="41款边框样式" transform="translate(-736.000000, -846.000000)">
+            <g id="bg" transform="translate(741.000056, 846.732267)">
+                <g id="编组-3" transform="translate(0.000000, 277.964267)">
+                    <line x1="4.49994391" y1="0" x2="535.499944" y2="0.1" id="路径-35" stroke="url(#linearGradient-1)" filter="url(#filter-2)"></line>
+                    <line x1="-5.60882781e-05" y1="0.691040039" x2="535.500127" y2="0.791040039" id="路径-35" stroke="url(#linearGradient-3)" transform="translate(267.750035, 0.741040) rotate(0.049298) translate(-267.750035, -0.741040) "></line>
+                </g>
+                <g id="编组-3" transform="translate(2.384725, 145.364273) scale(-1, 1) rotate(-270.000000) translate(-2.384725, -145.364273) translate(-142.979548, 145.018710)" fill-rule="nonzero">
+                    <polygon id="路径-35" fill="url(#linearGradient-4)" points="289.729126 0.19140625 289.729126 1.19140625 2.27050781 1.19140625 2.27050781 0.19140625"></polygon>
+                    <polygon id="路径-35" fill="url(#linearGradient-5)" transform="translate(145.364319, -0.115173) rotate(0.045403) translate(-145.364319, 0.115173) " points="290.728638 -0.61517334 290.728638 0.38482666 0 0.38482666 0 -0.61517334"></polygon>
+                </g>
+                <g id="编组-3" transform="translate(531.845662, 145.365063) scale(-1, 1) rotate(-270.000000) translate(-531.845662, -145.365063) translate(386.481389, 144.558749)" fill-rule="nonzero">
+                    <polygon id="路径-35" fill="url(#linearGradient-4)" points="289.729126 1.11230469 289.729126 2.11230469 2.27050781 2.11230469 2.27050781 1.11230469"></polygon>
+                    <polygon id="路径-35" fill="url(#linearGradient-5)" transform="translate(145.364319, -0.116150) rotate(0.045403) translate(-145.364319, 0.116150) " points="290.728638 -0.616149902 290.728638 0.383850098 0 0.383850098 0 -0.616149902"></polygon>
+                </g>
+                <g>
+                    <use fill-opacity="0.0509803928" fill="#000000" fill-rule="evenodd" xlink:href="#path-7"></use>
+                    <use fill="url(#radialGradient-6)" fill-rule="evenodd" xlink:href="#path-7"></use>
+                    <use fill="black" fill-opacity="1" filter="url(#filter-8)" xlink:href="#path-7"></use>
+                </g>
+                <g id="编组-10" transform="translate(16.999944, 37.203646)">
+                    <polygon id="矩形" fill="url(#radialGradient-9)" points="496 0 496 240.344116 0 240.344116 0 0"></polygon>
+                    <polygon id="XMLID_67_" fill="url(#linearGradient-10)" fill-rule="nonzero" transform="translate(252.000000, 234.642535) scale(-1, 1) rotate(180.000000) translate(-252.000000, -234.642535) " points="495 233.142535 495 236.142535 9 236.142535 9 233.142535"></polygon>
+                    <polygon id="直线-2" fill="url(#linearGradient-11)" fill-rule="nonzero" points="490.951782 239.844116 490.951782 240.844116 5.04882812 240.844116 5.04882812 239.844116"></polygon>
+                </g>
+                <g id="装饰" transform="translate(34.499944, 272.553622) scale(-1, 1) rotate(-360.000000) translate(-34.499944, -272.553622) translate(11.999944, 271.553622)" fill="#00BAFF">
+                    <polygon id="矩形" fill-opacity="0.90196079" points="5 0 2.5 2 0 2 2.5 0"></polygon>
+                    <polygon id="矩形" fill-opacity="0.800000012" points="10 0 7.5 2 5 2 7.5 0"></polygon>
+                    <polygon id="矩形" fill-opacity="0.701960802" points="15 0 12.5 2 10 2 12.5 0"></polygon>
+                    <polygon id="矩形" fill-opacity="0.600000024" points="20 0 17.5 2 15 2 17.5 0"></polygon>
+                    <polygon id="矩形" fill-opacity="0.501960814" points="25 0 22.5 2 20 2 22.5 0"></polygon>
+                    <polygon id="矩形" fill-opacity="0.400000006" points="30 0 27.5 2 25 2 27.5 0"></polygon>
+                    <polygon id="矩形" fill-opacity="0.301960796" points="35 0 32.5 2 30 2 32.5 0"></polygon>
+                    <polygon id="矩形" fill-opacity="0.200000003" points="40 0 37.5 2 35 2 37.5 0"></polygon>
+                    <polygon id="矩形" fill-opacity="0.101960786" points="45 0 42.5 2 40 2 42.5 0"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
